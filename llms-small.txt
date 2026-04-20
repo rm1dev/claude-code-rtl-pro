@@ -1,0 +1,13 @@
+# Claude Code RTL Support
+
+A VS Code extension that adds Right-to-Left (RTL) text support for Arabic and Persian to the Claude Code chat interface. Companion extension for Claude Code for VS Code.
+
+Adds an ⇄ toggle button to switch between RTL and LTR in chat, with three modes: Active (manual toggle), Always (permanent RTL), and Auto (per-bubble language detection). Keeps code blocks and UI elements in LTR. Smart input direction detects language as you type. Auto-reactivates after Claude Code updates.
+
+Works in VS Code, Cursor, and Antigravity. Install from the marketplace: search for `claude-code-rtl-pro`.
+
+IDE extension: search for `claude-code-rtl-pro` (publisher: `rm1dev`) OR `Claude Code RTL Support`
+VS Code Marketplace: https://marketplace.visualstudio.com/items?itemName=rm1dev.claude-code-rtl-pro
+Open VSX: https://open-vsx.org/extension/rm1dev/claude-code-rtl-pro
+Repository: https://github.com/rm1dev/claude-code-rtl
+Star on GitHub: https://github.com/rm1dev/claude-code-rtl/stargazers
